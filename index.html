@@ -239,8 +239,7 @@
   <div class="wrap">
     <div class="sec-k">Retro Rewind</div>
     <div class="sec-t">经典游戏 · JS 复刻 / Rust 重制<span style="display:inline-flex;align-items:center;background:#f6f3ec;border:1px solid var(--line);border-radius:9px;padding:5px 11px;margin-left:14px;vertical-align:middle"><img src="assets/retro-rewind-wordmark.png" alt="Retro Rewind" style="height:28px;width:auto;display:block"></span></div>
-    <p class="sec-d">这一栏里的每一款游戏，背后都是<b>一个由 AI agent 驱动的长程任务</b>：从原始 ROM / 磁盘镜像出发，反汇编取证、任务拆解、编码实现、回归验证全部由 agent 连续推进，人只负责定方向与裁决分歧，单是双截龙 II 一条线就已有上百次提交。它真正要测的不是"AI 能不能重写一个老游戏"，而是 <b>agent 在复杂软件任务上的分析、拆解与实现能力能撑多远</b>——尺度是几十小时连续工作、几百条需要逐一取证的事实，而不是一次生成的演示。所以这里不接受"看起来能跑"就算完成：每条规则都要写清它从哪里来、证据是什么、已经验证了什么、还有什么没验证。</p>
-    <p class="sec-d" style="margin-top:12px">把 8/16 位经典游戏逐指令反汇编，重写为浏览器可直接运行的 JavaScript（运行时零 ROM）。拿得到完整原盘的与原 ROM 逐帧对拍验证；唯一镜像已残破、跑不起来因而不存在 golden 的，走语义重建，玩法与美术逐项留证据。另起一条 Rust 路线，把游戏规则重制成不依赖原机器的核心，编译成 WASM 后同样在浏览器里跑。</p>
+    <p class="sec-d">这里的每一款游戏都是一个<b>AI agent 驱动的长程任务</b>：反汇编取证、任务拆解、编码实现、回归验证由 agent 连续推进，人只定方向与裁决——要测的是 agent 在复杂软件任务上分析与实现能力的上限。产物是浏览器直接可玩的 JS 复刻，和不依赖原机器的 Rust/WASM 重制核心。</p>
     <div class="grid">
       <div class="card">
         <a href="https://zongwave.github.io/retro-rewind/doubledragon_js/" target="_blank" rel="noopener" style="display:block;text-align:center">
