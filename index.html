@@ -238,8 +238,8 @@
 <section id="games">
   <div class="wrap">
     <div class="sec-k">Retro Rewind</div>
-    <div class="sec-t">经典游戏 · JS 复刻<span style="display:inline-flex;align-items:center;background:#f6f3ec;border:1px solid var(--line);border-radius:9px;padding:5px 11px;margin-left:14px;vertical-align:middle"><img src="assets/retro-rewind-wordmark.png" alt="Retro Rewind" style="height:28px;width:auto;display:block"></span></div>
-    <p class="sec-d">把 8/16 位经典游戏反汇编后重写为浏览器可直接运行的 JavaScript，并与原 ROM 逐帧对拍验证。</p>
+    <div class="sec-t">经典游戏 · JS 复刻 / Rust 重制<span style="display:inline-flex;align-items:center;background:#f6f3ec;border:1px solid var(--line);border-radius:9px;padding:5px 11px;margin-left:14px;vertical-align:middle"><img src="assets/retro-rewind-wordmark.png" alt="Retro Rewind" style="height:28px;width:auto;display:block"></span></div>
+    <p class="sec-d">把 8/16 位经典游戏逐指令反汇编，重写为浏览器可直接运行的 JavaScript（运行时零 ROM，与原 ROM 逐帧对拍验证）；并另起一条 Rust 路线，把游戏规则重制成不依赖原机器的核心，编译成 WASM 后同样在浏览器里跑。</p>
     <div class="grid">
       <div class="card">
         <a href="https://zongwave.github.io/retro-rewind/doubledragon_js/" target="_blank" rel="noopener" style="display:block;text-align:center">
@@ -254,9 +254,18 @@
           <img src="https://zongwave.github.io/retro-rewind/docs/games/sabotage.png?v=2" alt="Sabotage Apple II JS 复刻游戏画面" loading="lazy" style="display:inline-block;max-width:100%;max-height:210px;width:auto;height:auto;border-radius:10px;border:1px solid var(--line);margin-bottom:14px">
         </a>
         <h3>Sabotage · Apple II</h3>
-        <p>Apple II 1981 · 6502 反汇编重构，浏览器直接开玩。</p>
-        <div class="foot"><a href="https://zongwave.github.io/retro-rewind/sabotage_js/" target="_blank" rel="noopener">在线试玩 →</a></div>
+        <p>Apple II 1981 · 6502 反汇编重构，浏览器直接开玩；同一条规则另有 Rust 重制的 WASM 核心。</p>
+        <div class="foot"><a href="https://zongwave.github.io/retro-rewind/sabotage_js/" target="_blank" rel="noopener">在线试玩 →</a> ｜ <a href="https://zongwave.github.io/retro-rewind/rust/web/" target="_blank" rel="noopener">Rust/WASM 版 →</a></div>
       </div>
+      <div class="card">
+        <a href="https://zongwave.github.io/retro-rewind/implementations/js/games/swashbuckler_js/" target="_blank" rel="noopener" style="display:block;text-align:center">
+          <img src="https://zongwave.github.io/retro-rewind/docs/games/swashbuckler.png?v=2" alt="Swashbuckler Apple II JS 重制游戏画面" loading="lazy" style="display:inline-block;max-width:100%;max-height:210px;width:auto;height:auto;border-radius:10px;border:1px solid var(--line);margin-bottom:14px">
+        </a>
+        <h3>Swashbuckler · Apple II</h3>
+        <p>Apple II 19xx 剑斗 · 唯一镜像半破、没有可运行 golden，因此走语义重建：玩法铁证、真标题页与真精灵都从残存明文扇区恢复。</p>
+        <div class="foot"><a href="https://zongwave.github.io/retro-rewind/implementations/js/games/swashbuckler_js/" target="_blank" rel="noopener">在线试玩 →</a></div>
+      </div>
+
     </div>
   </div>
 </section>
